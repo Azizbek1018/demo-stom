@@ -33,7 +33,7 @@ logger = logging.getLogger("dentix")
 # ─── Konfiguratsiya ──────────────────────────────────────────────────────────
 
 # Buyurtma tugmasi uchun bog'lanish manzili. O'z Telegram usernameingizni yozing (@ belgisisiz).
-CONTACT_USERNAME = "dentix_admin"
+CONTACT_USERNAME = "nasriddinov1018"
 CONTACT_URL = f"https://t.me/{CONTACT_USERNAME}"
 
 DOCTOR_NAME = "Dr. Aziz"
